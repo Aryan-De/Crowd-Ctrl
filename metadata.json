@@ -1,0 +1,5 @@
+{
+  "name": "Crowd Control",
+  "description": "CCTV crowd monitoring and stampede prevention system",
+  "requestFramePermissions": ["camera"]
+}
